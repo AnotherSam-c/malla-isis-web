@@ -1,0 +1,769 @@
+{
+  "version": 1,
+  "plan": "Plan de estudios N.° 15",
+  "updatedAt": "2026-12-14T21:55:00.000Z",
+  "state": {
+    "completedIds": [
+      "MABA",
+      "FIBA",
+      "PRI1IS",
+      "IPRO",
+      "FCO1",
+      "CLE1",
+      "CALD",
+      "ALLI",
+      "FIS1",
+      "DDYA",
+      "MPIN",
+      "CLE2",
+      "CALI",
+      "FUEC",
+      "MYSD",
+      "LYMD",
+      "HGCL",
+      "CLE3",
+      "CALV",
+      "PRYE",
+      "DOPO",
+      "TPYC",
+      "FUPR"
+    ],
+    "plannedIds": [
+      "ECDI",
+      "ODSC",
+      "PRI2IS",
+      "DOSW",
+      "PTIA",
+      "CLE4",
+      "AYSR",
+      "ARSW",
+      "ET01",
+      "CIPP",
+      "CLE6",
+      "CLE5",
+      "SOGR",
+      "FDSI",
+      "TDSE",
+      "SWNT",
+      "ET02",
+      "CLE7",
+      "OGR1",
+      "OGR2",
+      "OGR3",
+      "OGR4",
+      "ET03"
+    ],
+    "intersemestralIds": [
+      "FIS2"
+    ],
+    "technicalSlots": {
+      "ET01": {
+        "entryId": "slot-ET01",
+        "catalogId": "COCU_M",
+        "code": "COCU_M",
+        "name": "Computación cuántica",
+        "credits": 3,
+        "creditsByLine": {
+          "line-1-arquitectura-tecnologica-y-s": 3,
+          "line-3-ingenieria-de-software": 3
+        },
+        "kind": "CO",
+        "lineIds": [
+          "line-1-arquitectura-tecnologica-y-s",
+          "line-3-ingenieria-de-software"
+        ],
+        "status": "planned",
+        "prereqsPlan15": [
+          "ODSC",
+          "PRYE"
+        ],
+        "extraPrereqs": [],
+        "isCustom": false
+      },
+      "ET02": {
+        "entryId": "slot-ET02",
+        "catalogId": "PENU_M",
+        "code": "PENU_M",
+        "name": "Paradigmas Emergentes en Computación en la Nube",
+        "credits": 3,
+        "creditsByLine": {
+          "line-1-arquitectura-tecnologica-y-s": 3
+        },
+        "kind": "CO",
+        "lineIds": [
+          "line-1-arquitectura-tecnologica-y-s"
+        ],
+        "status": "planned",
+        "prereqsPlan15": [
+          "AYSR"
+        ],
+        "extraPrereqs": [],
+        "isCustom": false
+      },
+      "ET03": {
+        "entryId": "slot-ET03",
+        "catalogId": "CIBR_M",
+        "code": "CIBR_M",
+        "name": "Ciberinteligencia",
+        "credits": 3,
+        "creditsByLine": {
+          "line-1-arquitectura-tecnologica-y-s": 3
+        },
+        "kind": "CO",
+        "lineIds": [
+          "line-1-arquitectura-tecnologica-y-s"
+        ],
+        "status": "planned",
+        "prereqsPlan15": [
+          "FDSI"
+        ],
+        "extraPrereqs": [],
+        "isCustom": false
+      }
+    },
+    "additionalTechnical": [],
+    "semesterExtras": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": {
+        "entryId": "extra-sem-5",
+        "semester": 5,
+        "catalogId": null,
+        "code": "PSOC",
+        "name": "Psicología Social",
+        "credits": 2,
+        "categoryId": "institucional",
+        "categoryLabel": "Común Inst.",
+        "nucleus": "institucional",
+        "kind": null,
+        "creditsByLine": {},
+        "lineIds": [],
+        "status": "planned",
+        "contactHours": 3,
+        "prereqsPlan15": [],
+        "extraPrereqs": [],
+        "isCustom": true
+      },
+      "6": null,
+      "7": null,
+      "8": {
+        "entryId": "extra-sem-8",
+        "semester": 8,
+        "catalogId": "CLSC_M",
+        "code": "CLSC_M",
+        "name": "Cloud Security",
+        "credits": 3,
+        "categoryId": "CO",
+        "categoryLabel": "Coterminal CO",
+        "nucleus": "especifica",
+        "kind": "CO",
+        "creditsByLine": {
+          "line-1-arquitectura-tecnologica-y-s": 3
+        },
+        "lineIds": [
+          "line-1-arquitectura-tecnologica-y-s"
+        ],
+        "status": "planned",
+        "contactHours": 4.5,
+        "prereqsPlan15": [
+          "FDSI"
+        ],
+        "extraPrereqs": [],
+        "isCustom": false
+      }
+    },
+    "activeRouteId": "route-seguridad-s8",
+    "savedRoutes": [
+      {
+        "id": "route-seguridad-s8",
+        "name": "Seguridad · Completa (FIS2 intersem. + CLSC_M en Sem 8)",
+        "updatedAt": "2026-12-14T21:55:00.000Z",
+        "snapshot": {
+          "completedIds": [
+            "MABA",
+            "FIBA",
+            "PRI1IS",
+            "IPRO",
+            "FCO1",
+            "CLE1",
+            "CALD",
+            "ALLI",
+            "FIS1",
+            "DDYA",
+            "MPIN",
+            "CLE2",
+            "CALI",
+            "FUEC",
+            "MYSD",
+            "LYMD",
+            "HGCL",
+            "CLE3",
+            "CALV",
+            "PRYE",
+            "DOPO",
+            "TPYC",
+            "FUPR"
+          ],
+          "plannedIds": [
+            "ECDI",
+            "ODSC",
+            "PRI2IS",
+            "DOSW",
+            "PTIA",
+            "CLE4",
+            "AYSR",
+            "ARSW",
+            "ET01",
+            "CIPP",
+            "CLE6",
+            "CLE5",
+            "SOGR",
+            "FDSI",
+            "TDSE",
+            "SWNT",
+            "ET02",
+            "CLE7",
+            "OGR1",
+            "OGR2",
+            "OGR3",
+            "OGR4",
+            "ET03"
+          ],
+          "intersemestralIds": [
+            "FIS2"
+          ],
+          "technicalSlots": {
+            "ET01": {
+              "entryId": "slot-ET01",
+              "catalogId": "COCU_M",
+              "code": "COCU_M",
+              "name": "Computación cuántica",
+              "credits": 3,
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3,
+                "line-3-ingenieria-de-software": 3
+              },
+              "kind": "CO",
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s",
+                "line-3-ingenieria-de-software"
+              ],
+              "status": "planned",
+              "prereqsPlan15": [
+                "ODSC",
+                "PRYE"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            },
+            "ET02": {
+              "entryId": "slot-ET02",
+              "catalogId": "PENU_M",
+              "code": "PENU_M",
+              "name": "Paradigmas Emergentes en Computación en la Nube",
+              "credits": 3,
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3
+              },
+              "kind": "CO",
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s"
+              ],
+              "status": "planned",
+              "prereqsPlan15": [
+                "AYSR"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            },
+            "ET03": {
+              "entryId": "slot-ET03",
+              "catalogId": "CIBR_M",
+              "code": "CIBR_M",
+              "name": "Ciberinteligencia",
+              "credits": 3,
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3
+              },
+              "kind": "CO",
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s"
+              ],
+              "status": "planned",
+              "prereqsPlan15": [
+                "FDSI"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            }
+          },
+          "additionalTechnical": [],
+          "semesterExtras": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": {
+              "entryId": "extra-sem-5",
+              "semester": 5,
+              "catalogId": null,
+              "code": "PSOC",
+              "name": "Psicología Social",
+              "credits": 2,
+              "categoryId": "institucional",
+              "categoryLabel": "Común Inst.",
+              "nucleus": "institucional",
+              "kind": null,
+              "creditsByLine": {},
+              "lineIds": [],
+              "status": "planned",
+              "contactHours": 3,
+              "prereqsPlan15": [],
+              "extraPrereqs": [],
+              "isCustom": true
+            },
+            "6": null,
+            "7": null,
+            "8": {
+              "entryId": "extra-sem-8",
+              "semester": 8,
+              "catalogId": "CLSC_M",
+              "code": "CLSC_M",
+              "name": "Cloud Security",
+              "credits": 3,
+              "categoryId": "CO",
+              "categoryLabel": "Coterminal CO",
+              "nucleus": "especifica",
+              "kind": "CO",
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3
+              },
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s"
+              ],
+              "status": "planned",
+              "contactHours": 4.5,
+              "prereqsPlan15": [
+                "FDSI"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            }
+          }
+        }
+      },
+      {
+        "id": "route-seguridad-acelerada",
+        "name": "Seguridad · Acelerada (ODSC + FIS2 intersem.)",
+        "updatedAt": "2026-12-14T21:55:00.000Z",
+        "snapshot": {
+          "completedIds": [
+            "MABA",
+            "FIBA",
+            "PRI1IS",
+            "IPRO",
+            "FCO1",
+            "CLE1",
+            "CALD",
+            "ALLI",
+            "FIS1",
+            "DDYA",
+            "MPIN",
+            "CLE2",
+            "CALI",
+            "FUEC",
+            "MYSD",
+            "LYMD",
+            "HGCL",
+            "CLE3",
+            "CALV",
+            "PRYE",
+            "DOPO",
+            "TPYC",
+            "FUPR"
+          ],
+          "plannedIds": [
+            "ECDI",
+            "PRI2IS",
+            "DOSW",
+            "PTIA",
+            "CLE4",
+            "AYSR",
+            "ARSW",
+            "ET01",
+            "CIPP",
+            "CLE6",
+            "CLE5",
+            "SOGR",
+            "FDSI",
+            "TDSE",
+            "SWNT",
+            "ET02",
+            "CLE7",
+            "OGR1",
+            "OGR2",
+            "OGR3",
+            "OGR4",
+            "ET03"
+          ],
+          "intersemestralIds": [
+            "ODSC",
+            "FIS2"
+          ],
+          "technicalSlots": {
+            "ET01": {
+              "entryId": "slot-ET01",
+              "catalogId": "COCU_M",
+              "code": "COCU_M",
+              "name": "Computación cuántica",
+              "credits": 3,
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3,
+                "line-3-ingenieria-de-software": 3
+              },
+              "kind": "CO",
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s",
+                "line-3-ingenieria-de-software"
+              ],
+              "status": "planned",
+              "prereqsPlan15": [
+                "ODSC",
+                "PRYE"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            },
+            "ET02": {
+              "entryId": "slot-ET02",
+              "catalogId": "CIBR_M",
+              "code": "CIBR_M",
+              "name": "Ciberinteligencia",
+              "credits": 3,
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3
+              },
+              "kind": "CO",
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s"
+              ],
+              "status": "planned",
+              "prereqsPlan15": [
+                "FDSI"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            },
+            "ET03": {
+              "entryId": "slot-ET03",
+              "catalogId": "CLSC_M",
+              "code": "CLSC_M",
+              "name": "Cloud Security",
+              "credits": 3,
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3
+              },
+              "kind": "CO",
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s"
+              ],
+              "status": "planned",
+              "prereqsPlan15": [
+                "FDSI"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            }
+          },
+          "additionalTechnical": [],
+          "semesterExtras": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": {
+              "entryId": "extra-sem-5",
+              "semester": 5,
+              "catalogId": null,
+              "code": "PSOC",
+              "name": "Psicología Social",
+              "credits": 2,
+              "categoryId": "institucional",
+              "categoryLabel": "Común Inst.",
+              "nucleus": "institucional",
+              "kind": null,
+              "creditsByLine": {},
+              "lineIds": [],
+              "status": "planned",
+              "contactHours": 3,
+              "prereqsPlan15": [],
+              "extraPrereqs": [],
+              "isCustom": true
+            },
+            "6": null,
+            "7": null,
+            "8": {
+              "entryId": "extra-sem-8",
+              "semester": 8,
+              "catalogId": "CSIT_M",
+              "code": "CSIT_M",
+              "name": "Ciberseguridad en IoT",
+              "credits": 3,
+              "categoryId": "CO",
+              "categoryLabel": "Coterminal CO",
+              "nucleus": "especifica",
+              "kind": "CO",
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3
+              },
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s"
+              ],
+              "status": "planned",
+              "contactHours": 4.5,
+              "prereqsPlan15": [
+                "FDSI"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            }
+          }
+        }
+      },
+      {
+        "id": "route-base-limpia",
+        "name": "Mi base real (67 cr + PSOC, sin énfasis)",
+        "updatedAt": "2026-12-14T21:55:00.000Z",
+        "snapshot": {
+          "completedIds": [
+            "MABA",
+            "FIBA",
+            "PRI1IS",
+            "IPRO",
+            "FCO1",
+            "CLE1",
+            "CALD",
+            "ALLI",
+            "FIS1",
+            "DDYA",
+            "MPIN",
+            "CLE2",
+            "CALI",
+            "FUEC",
+            "MYSD",
+            "LYMD",
+            "HGCL",
+            "CLE3",
+            "CALV",
+            "PRYE",
+            "DOPO",
+            "TPYC",
+            "FUPR"
+          ],
+          "plannedIds": [],
+          "intersemestralIds": [],
+          "technicalSlots": {
+            "ET01": null,
+            "ET02": null,
+            "ET03": null
+          },
+          "additionalTechnical": [],
+          "semesterExtras": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": {
+              "entryId": "extra-sem-5",
+              "semester": 5,
+              "catalogId": null,
+              "code": "PSOC",
+              "name": "Psicología Social",
+              "credits": 2,
+              "categoryId": "institucional",
+              "categoryLabel": "Común Inst.",
+              "nucleus": "institucional",
+              "kind": null,
+              "creditsByLine": {},
+              "lineIds": [],
+              "status": "planned",
+              "contactHours": 3,
+              "prereqsPlan15": [],
+              "extraPrereqs": [],
+              "isCustom": true
+            },
+            "6": null,
+            "7": null,
+            "8": null
+          }
+        }
+      }
+    ],
+    "routeHistory": [
+      {
+        "id": "hist-prev-5259577",
+        "label": "Estado anterior (antes de llenar Sem 6–8 y coterminal Sem 8)",
+        "savedAt": "2026-12-14T21:49:27.490Z",
+        "routeId": "route-seguridad-s8",
+        "activeRouteId": "route-seguridad-s8",
+        "routeName": "Seguridad · Completa (FIS2 intersem. + CLSC_M en Sem 8)",
+        "restoreDeletedRoute": false,
+        "snapshot": {
+          "completedIds": [
+            "MABA",
+            "FIBA",
+            "PRI1IS",
+            "IPRO",
+            "FCO1",
+            "CLE1",
+            "CALD",
+            "ALLI",
+            "FIS1",
+            "DDYA",
+            "MPIN",
+            "CLE2",
+            "CALI",
+            "FUEC",
+            "MYSD",
+            "LYMD",
+            "HGCL",
+            "CLE3",
+            "CALV",
+            "PRYE",
+            "DOPO",
+            "TPYC",
+            "FUPR"
+          ],
+          "plannedIds": [
+            "ECDI",
+            "ODSC",
+            "DOSW",
+            "PTIA",
+            "CLE4",
+            "PRI2IS"
+          ],
+          "intersemestralIds": [
+            "FIS2"
+          ],
+          "technicalSlots": {
+            "ET01": {
+              "entryId": "slot-ET01",
+              "catalogId": "COCU_M",
+              "code": "COCU_M",
+              "name": "Computación cuántica",
+              "credits": 3,
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3,
+                "line-3-ingenieria-de-software": 3
+              },
+              "kind": "CO",
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s",
+                "line-3-ingenieria-de-software"
+              ],
+              "status": "planned",
+              "prereqsPlan15": [
+                "ODSC",
+                "PRYE"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            },
+            "ET02": {
+              "entryId": "slot-ET02",
+              "catalogId": "PENU_M",
+              "code": "PENU_M",
+              "name": "Paradigmas Emergentes en Computación en la Nube",
+              "credits": 3,
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3
+              },
+              "kind": "CO",
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s"
+              ],
+              "status": "planned",
+              "prereqsPlan15": [
+                "AYSR"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            },
+            "ET03": {
+              "entryId": "slot-ET03",
+              "catalogId": "CIBR_M",
+              "code": "CIBR_M",
+              "name": "Ciberinteligencia",
+              "credits": 3,
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3
+              },
+              "kind": "CO",
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s"
+              ],
+              "status": "planned",
+              "prereqsPlan15": [
+                "FDSI"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            }
+          },
+          "additionalTechnical": [
+            {
+              "entryId": "plan-add-CLSC_M-1797284136083",
+              "catalogId": "CLSC_M",
+              "code": "CLSC_M",
+              "name": "Cloud Security",
+              "credits": 3,
+              "creditsByLine": {
+                "line-1-arquitectura-tecnologica-y-s": 3
+              },
+              "kind": "CO",
+              "lineIds": [
+                "line-1-arquitectura-tecnologica-y-s"
+              ],
+              "status": "planned",
+              "prereqsPlan15": [
+                "FDSI"
+              ],
+              "extraPrereqs": [],
+              "isCustom": false
+            }
+          ],
+          "semesterExtras": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": {
+              "entryId": "extra-sem-5",
+              "semester": 5,
+              "catalogId": null,
+              "code": "PSOC",
+              "name": "Psicología Social",
+              "credits": 2,
+              "categoryId": "institucional",
+              "categoryLabel": "Común Inst.",
+              "nucleus": "institucional",
+              "kind": null,
+              "creditsByLine": {},
+              "lineIds": [],
+              "status": "planned",
+              "contactHours": 3,
+              "prereqsPlan15": [],
+              "extraPrereqs": [],
+              "isCustom": true
+            },
+            "6": null,
+            "7": null,
+            "8": null
+          }
+        }
+      }
+    ]
+  }
+}
